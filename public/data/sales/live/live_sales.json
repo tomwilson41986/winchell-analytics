@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-04T06:19:38+00:00",
+  "generated_at": "2026-12-05T06:17:53+00:00",
   "catalogues": [
+    {
+      "id": "tattersalls-online|the-millie-plummer-trust-auctions|2026-11",
+      "house": "Tattersalls Online",
+      "country": "UK",
+      "name": "The Millie Plummer Trust Auctions",
+      "sale_type": "Mixed",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-07",
+      "is_active": true,
+      "is_new": true,
+      "status": "Active · New",
+      "url": "https://secure.tattersalls.com/online/OCB26/Main",
+      "house_url": "https://www.tattersallsonline.com",
+      "online": true,
+      "first_seen": "2026-12-05",
+      "lots_error": "",
+      "lots": []
+    },
     {
       "id": "tattersalls-online|online-december-sale|2026-12",
       "house": "Tattersalls Online",
@@ -834,7 +852,7 @@
           "sire": "",
           "dam": "",
           "dam_sire": "",
-          "vendor": "Showcase Equine LTD"
+          "vendor": "Seán Freney Bloodstock"
         },
         {
           "lot_no": "81",
@@ -1594,7 +1612,7 @@
           "sire": "",
           "dam": "",
           "dam_sire": "",
-          "vendor": "Showcase Equine LTD"
+          "vendor": "Seán Freney Bloodstock"
         },
         {
           "lot_no": "158",
@@ -2134,7 +2152,7 @@
           "sire": "",
           "dam": "",
           "dam_sire": "",
-          "vendor": "Showcase Equine LTD"
+          "vendor": "Seán Freney Bloodstock"
         },
         {
           "lot_no": "212",
@@ -2174,7 +2192,7 @@
           "sire": "",
           "dam": "",
           "dam_sire": "",
-          "vendor": "Showcase Equine LTD"
+          "vendor": "Seán Freney Bloodstock"
         },
         {
           "lot_no": "216",
@@ -2480,9 +2498,9 @@
       "sale_type": "Mixed",
       "start_date": "2026-12-07",
       "end_date": null,
-      "is_active": false,
+      "is_active": true,
       "is_new": false,
-      "status": "Live",
+      "status": "Active",
       "url": "https://gavelhouse.co.nz",
       "house_url": "https://gavelhouse.co.nz",
       "online": true,
@@ -2703,6 +2721,6 @@
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=18, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=2, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
+    "source_status": "tattersalls=18, tattersalls_online=2, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=2, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
   }
 }
