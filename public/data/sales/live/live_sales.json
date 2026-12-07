@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:17:51+00:00",
+  "generated_at": "2026-12-07T06:28:14+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|the-millie-plummer-trust-auctions|2026-11",
@@ -27,9 +27,9 @@
       "sale_type": "Mixed",
       "start_date": "2026-12-09",
       "end_date": "2026-12-10",
-      "is_active": false,
+      "is_active": true,
       "is_new": false,
-      "status": "Upcoming",
+      "status": "Active",
       "url": "https://secure.tattersalls.com/online/ODE26/Main",
       "house_url": "https://www.tattersallsonline.com",
       "online": true,
