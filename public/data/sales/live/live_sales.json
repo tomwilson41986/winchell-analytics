@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-07T06:28:14+00:00",
+  "generated_at": "2026-12-08T06:19:25+00:00",
   "catalogues": [
-    {
-      "id": "tattersalls-online|the-millie-plummer-trust-auctions|2026-11",
-      "house": "Tattersalls Online",
-      "country": "UK",
-      "name": "The Millie Plummer Trust Auctions",
-      "sale_type": "Mixed",
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-07",
-      "is_active": true,
-      "is_new": false,
-      "status": "Active",
-      "url": "https://secure.tattersalls.com/online/OCB26/Main",
-      "house_url": "https://www.tattersallsonline.com",
-      "online": true,
-      "first_seen": "2026-12-05",
-      "lots_error": "",
-      "lots": []
-    },
     {
       "id": "tattersalls-online|online-december-sale|2026-12",
       "house": "Tattersalls Online",
@@ -2491,233 +2473,22 @@
       "lots": []
     },
     {
-      "id": "gavelhouse|gavelhouse-com-thoroughbred-7-december-2026-auction|2026-12",
+      "id": "gavelhouse|gavelhouse-com-thoroughbred-21-december-2026-auction|2026-12",
       "house": "Gavelhouse",
       "country": "NZ",
-      "name": "gavelhouse.com Thoroughbred 7 December 2026 auction",
+      "name": "gavelhouse.com Thoroughbred 21 December 2026 auction",
       "sale_type": "Mixed",
-      "start_date": "2026-12-07",
+      "start_date": "2026-12-21",
       "end_date": null,
-      "is_active": true,
-      "is_new": false,
-      "status": "Active",
+      "is_active": false,
+      "is_new": true,
+      "status": "New",
       "url": "https://gavelhouse.co.nz",
       "house_url": "https://gavelhouse.co.nz",
       "online": true,
-      "first_seen": "2026-11-24",
+      "first_seen": "2026-12-08",
       "lots_error": "",
-      "lots": [
-        {
-          "lot_no": "6",
-          "horse_name": "Unnamed",
-          "sex": "5",
-          "colour": "3",
-          "sire": "Time Test",
-          "dam": "Rebel Rocker",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "17",
-          "horse_name": "Genovese",
-          "sex": "5",
-          "colour": "3",
-          "sire": "Ocean Park",
-          "dam": "Rationable",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "8",
-          "horse_name": "The Bronze Key",
-          "sex": "4",
-          "colour": "10",
-          "sire": "King's Legacy",
-          "dam": "Key to the Mak",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "14",
-          "horse_name": "Morada",
-          "sex": "4",
-          "colour": "5",
-          "sire": "Redwood",
-          "dam": "Lychee",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "20",
-          "horse_name": "Silky Shuba",
-          "sex": "5",
-          "colour": "6",
-          "sire": "Russian Revolution",
-          "dam": "Pelage",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "4",
-          "horse_name": "Unnamed",
-          "sex": "3",
-          "colour": "3",
-          "sire": "Contributer",
-          "dam": "Tamarama",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "13",
-          "horse_name": "Meridivaci",
-          "sex": "4",
-          "colour": "6",
-          "sire": "Tivaci",
-          "dam": "Meridian",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "15",
-          "horse_name": "Chuffed",
-          "sex": "5",
-          "colour": "3",
-          "sire": "Savabeel",
-          "dam": "Glad",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "5",
-          "horse_name": "Unnamed",
-          "sex": "3",
-          "colour": "3",
-          "sire": "Turn Me Loose",
-          "dam": "Hayley Grace",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "9",
-          "horse_name": "Boom Town",
-          "sex": "4",
-          "colour": "3",
-          "sire": "Darci Brahma",
-          "dam": "Laurelling",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "21",
-          "horse_name": "Tavis Court",
-          "sex": "4",
-          "colour": "3",
-          "sire": "Tavistock",
-          "dam": "Keep Her Free",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "19",
-          "horse_name": "Miss Dixie",
-          "sex": "5",
-          "colour": "3",
-          "sire": "Contributer",
-          "dam": "Phoebe Snow",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "12",
-          "horse_name": "Lydiard Park",
-          "sex": "4",
-          "colour": "3",
-          "sire": "Wootton Bassett",
-          "dam": "Ciarlet",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "11",
-          "horse_name": "Karyon",
-          "sex": "5",
-          "colour": "3",
-          "sire": "Ferrando",
-          "dam": "Hasta la Brahma",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "7",
-          "horse_name": "Seth Warrior",
-          "sex": "2",
-          "colour": "3",
-          "sire": "Super Seth",
-          "dam": "Tessastock",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "10",
-          "horse_name": "Jasper",
-          "sex": "4",
-          "colour": "6",
-          "sire": "Derryn",
-          "dam": "Lexi",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "3",
-          "horse_name": "Unnamed",
-          "sex": "4",
-          "colour": "3",
-          "sire": "Noverre",
-          "dam": "Quattro Katie",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "16",
-          "horse_name": "Edinglassie",
-          "sex": "3",
-          "colour": "3",
-          "sire": "Hello Youmzain",
-          "dam": "Seven Schillings",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "18",
-          "horse_name": "Megatrendz",
-          "sex": "5",
-          "colour": "6",
-          "sire": "More Than Ready",
-          "dam": "Benatina",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "2",
-          "horse_name": "Unnamed",
-          "sex": "3",
-          "colour": "3",
-          "sire": "Ardrossan",
-          "dam": "Picual",
-          "dam_sire": "",
-          "vendor": ""
-        },
-        {
-          "lot_no": "1",
-          "horse_name": "Unnamed",
-          "sex": "3",
-          "colour": "3",
-          "sire": "Hello Youmzain",
-          "dam": "Crowning Star",
-          "dam_sire": "",
-          "vendor": ""
-        }
-      ]
+      "lots": []
     }
   ],
   "diagnostics": {
