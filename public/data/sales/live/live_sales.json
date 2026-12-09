@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:19:25+00:00",
+  "generated_at": "2026-12-09T06:23:10+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-december-sale|2026-12",
@@ -29,7 +29,7 @@
       "end_date": null,
       "is_active": false,
       "is_new": false,
-      "status": "Catalogue Available",
+      "status": "Sale Live",
       "url": "https://www.tattersalls.ie/sales/sapphire-sale/4DCGI/Sale/BFS26/Main",
       "house_url": "https://www.tattersalls.ie",
       "online": false,
@@ -2481,8 +2481,8 @@
       "start_date": "2026-12-21",
       "end_date": null,
       "is_active": false,
-      "is_new": true,
-      "status": "New",
+      "is_new": false,
+      "status": "Live",
       "url": "https://gavelhouse.co.nz",
       "house_url": "https://gavelhouse.co.nz",
       "online": true,
@@ -2492,6 +2492,6 @@
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=18, tattersalls_online=2, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=2, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
+    "source_status": "tattersalls=18, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=2, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
   }
 }
