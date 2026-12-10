@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:23:10+00:00",
+  "generated_at": "2026-12-10T06:23:31+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-december-sale|2026-12",
@@ -258,7 +258,7 @@
         },
         {
           "lot_no": "23",
-          "horse_name": "Sands of Mali (FR)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Bay",
           "sire": "",
@@ -998,7 +998,7 @@
         },
         {
           "lot_no": "97",
-          "horse_name": "Little Big Bear (IRE)",
+          "horse_name": "",
           "sex": "Filly",
           "colour": "Bay",
           "sire": "",
@@ -1568,7 +1568,7 @@
         },
         {
           "lot_no": "155",
-          "horse_name": "Persian Force (IRE)",
+          "horse_name": "",
           "sex": "Filly",
           "colour": "Chestnut",
           "sire": "",
@@ -2419,24 +2419,6 @@
       ]
     },
     {
-      "id": "fasig-tipton|december-digital-sale|2026-12",
-      "house": "Fasig-Tipton",
-      "country": "US",
-      "name": "December Digital Sale",
-      "sale_type": "Mixed",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-09",
-      "is_active": true,
-      "is_new": false,
-      "status": "Active",
-      "url": "https://digital.fasigtipton.com/sales/",
-      "house_url": "https://www.fasigtipton.com",
-      "online": false,
-      "first_seen": "2026-11-03",
-      "lots_error": "",
-      "lots": []
-    },
-    {
       "id": "keeneland|january-horses-of-all-ages-sale|2027-01",
       "house": "Keeneland",
       "country": "US",
@@ -2492,6 +2474,6 @@
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=18, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=2, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
+    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=2, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
   }
 }
