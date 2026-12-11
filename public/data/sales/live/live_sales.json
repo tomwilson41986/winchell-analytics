@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:23:31+00:00",
+  "generated_at": "2026-12-11T06:23:28+00:00",
   "catalogues": [
-    {
-      "id": "tattersalls-online|online-december-sale|2026-12",
-      "house": "Tattersalls Online",
-      "country": "UK",
-      "name": "Online December Sale",
-      "sale_type": "Mixed",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-10",
-      "is_active": true,
-      "is_new": false,
-      "status": "Active",
-      "url": "https://secure.tattersalls.com/online/ODE26/Main",
-      "house_url": "https://www.tattersallsonline.com",
-      "online": true,
-      "first_seen": "2026-11-21",
-      "lots_error": "",
-      "lots": []
-    },
     {
       "id": "tattersalls-ireland|sapphire-sale|2026-12",
       "house": "Tattersalls Ireland",
@@ -2474,6 +2456,6 @@
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=2, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
+    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
   }
 }
