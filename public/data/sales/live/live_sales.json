@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:23:28+00:00",
+  "generated_at": "2026-12-12T06:21:04+00:00",
   "catalogues": [
     {
       "id": "tattersalls-ireland|sapphire-sale|2026-12",
@@ -310,7 +310,7 @@
         },
         {
           "lot_no": "30",
-          "horse_name": "Earthlight (IRE)",
+          "horse_name": "",
           "sex": "Filly",
           "colour": "Bay",
           "sire": "",
@@ -1170,7 +1170,7 @@
         },
         {
           "lot_no": "116",
-          "horse_name": "Shouldvebeenaring (GB)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Bay",
           "sire": "",
@@ -1420,7 +1420,7 @@
         },
         {
           "lot_no": "142",
-          "horse_name": "Dragon Symbol (GB)",
+          "horse_name": "",
           "sex": "Filly",
           "colour": "Grey",
           "sire": "",
