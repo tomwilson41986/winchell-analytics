@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:21:04+00:00",
+  "generated_at": "2026-12-13T06:21:05+00:00",
   "catalogues": [
     {
       "id": "tattersalls-ireland|sapphire-sale|2026-12",
@@ -9,9 +9,9 @@
       "sale_type": "Mixed",
       "start_date": "2026-12-15",
       "end_date": null,
-      "is_active": false,
+      "is_active": true,
       "is_new": false,
-      "status": "Sale Live",
+      "status": "Active",
       "url": "https://www.tattersalls.ie/sales/sapphire-sale/4DCGI/Sale/BFS26/Main",
       "house_url": "https://www.tattersalls.ie",
       "online": false,
@@ -1970,7 +1970,7 @@
         },
         {
           "lot_no": "197",
-          "horse_name": "Castle Star (IRE)",
+          "horse_name": "",
           "sex": "Filly",
           "colour": "Chestnut",
           "sire": "",
@@ -2419,6 +2419,24 @@
       "lots": []
     },
     {
+      "id": "magic-millions|2027-gold-coast-yearling-sale|2027-01",
+      "house": "Magic Millions",
+      "country": "AUS",
+      "name": "2027 Gold Coast Yearling Sale",
+      "sale_type": "Yearling",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-17",
+      "is_active": false,
+      "is_new": true,
+      "status": "New",
+      "url": "https://www.magicmillions.com.au/calendar/2027-gold-coast-yearling-sale/",
+      "house_url": "https://www.magicmillions.com.au",
+      "online": false,
+      "first_seen": "2026-12-13",
+      "lots_error": "",
+      "lots": []
+    },
+    {
       "id": "inglis|inglis-digital-aus|2026-12",
       "house": "Inglis",
       "country": "AUS",
@@ -2456,6 +2474,6 @@
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
+    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=26, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
   }
 }
