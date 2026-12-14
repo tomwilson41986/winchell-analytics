@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:21:05+00:00",
+  "generated_at": "2026-12-14T06:32:19+00:00",
   "catalogues": [
     {
       "id": "tattersalls-ireland|sapphire-sale|2026-12",
@@ -1850,7 +1850,7 @@
         },
         {
           "lot_no": "185",
-          "horse_name": "Big Evs (IRE)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Chestnut",
           "sire": "",
@@ -2419,24 +2419,6 @@
       "lots": []
     },
     {
-      "id": "magic-millions|2027-gold-coast-yearling-sale|2027-01",
-      "house": "Magic Millions",
-      "country": "AUS",
-      "name": "2027 Gold Coast Yearling Sale",
-      "sale_type": "Yearling",
-      "start_date": "2027-01-12",
-      "end_date": "2027-01-17",
-      "is_active": false,
-      "is_new": true,
-      "status": "New",
-      "url": "https://www.magicmillions.com.au/calendar/2027-gold-coast-yearling-sale/",
-      "house_url": "https://www.magicmillions.com.au",
-      "online": false,
-      "first_seen": "2026-12-13",
-      "lots_error": "",
-      "lots": []
-    },
-    {
       "id": "inglis|inglis-digital-aus|2026-12",
       "house": "Inglis",
       "country": "AUS",
@@ -2451,6 +2433,24 @@
       "house_url": "https://inglis.com.au",
       "online": false,
       "first_seen": "2026-11-27",
+      "lots_error": "",
+      "lots": []
+    },
+    {
+      "id": "magic-millions|2027-gold-coast-yearling-sale|2027-01",
+      "house": "Magic Millions",
+      "country": "AUS",
+      "name": "2027 Gold Coast Yearling Sale",
+      "sale_type": "Yearling",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-17",
+      "is_active": false,
+      "is_new": false,
+      "status": "Upcoming",
+      "url": "https://www.magicmillions.com.au/calendar/2027-gold-coast-yearling-sale/",
+      "house_url": "https://www.magicmillions.com.au",
+      "online": false,
+      "first_seen": "2026-12-13",
       "lots_error": "",
       "lots": []
     },
