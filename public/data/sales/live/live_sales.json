@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-14T06:32:19+00:00",
+  "generated_at": "2026-12-15T06:23:48+00:00",
   "catalogues": [
+    {
+      "id": "tattersalls-online|online-january-sale|2027-01",
+      "house": "Tattersalls Online",
+      "country": "UK",
+      "name": "Online January Sale",
+      "sale_type": "Mixed",
+      "start_date": "2027-01-08",
+      "end_date": null,
+      "is_active": false,
+      "is_new": true,
+      "status": "New",
+      "url": "https://secure.tattersalls.com/online/OJA27/Main/Overview",
+      "house_url": "https://www.tattersallsonline.com",
+      "online": true,
+      "first_seen": "2026-12-15",
+      "lots_error": "",
+      "lots": []
+    },
     {
       "id": "tattersalls-ireland|sapphire-sale|2026-12",
       "house": "Tattersalls Ireland",
@@ -130,7 +148,7 @@
         },
         {
           "lot_no": "12",
-          "horse_name": "Gleneagles (IRE)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Bay",
           "sire": "",
@@ -250,7 +268,7 @@
         },
         {
           "lot_no": "24",
-          "horse_name": "Space Traveller (GB)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Bay",
           "sire": "",
@@ -690,7 +708,7 @@
         },
         {
           "lot_no": "68",
-          "horse_name": "Supremacy (IRE)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Bay",
           "sire": "",
@@ -820,7 +838,7 @@
         },
         {
           "lot_no": "81",
-          "horse_name": "The Antarctic (IRE)",
+          "horse_name": "",
           "sex": "Filly",
           "colour": "Bay",
           "sire": "",
@@ -1070,7 +1088,7 @@
         },
         {
           "lot_no": "106",
-          "horse_name": "King of Steel (USA)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Bay",
           "sire": "",
@@ -1130,7 +1148,7 @@
         },
         {
           "lot_no": "112",
-          "horse_name": "Shouldvebeenaring (GB)",
+          "horse_name": "",
           "sex": "Colt",
           "colour": "Grey",
           "sire": "",
@@ -1150,7 +1168,7 @@
         },
         {
           "lot_no": "114",
-          "horse_name": "Let The Lion Roar (GB)",
+          "horse_name": "",
           "sex": "Filly",
           "colour": "Bay",
           "sire": "",
@@ -2470,7 +2488,138 @@
       "online": true,
       "first_seen": "2026-12-08",
       "lots_error": "",
-      "lots": []
+      "lots": [
+        {
+          "lot_no": "5",
+          "horse_name": "Perriam",
+          "sex": "4",
+          "colour": "6",
+          "sire": "Noverre",
+          "dam": "Tarras Falls",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "12",
+          "horse_name": "Shanro",
+          "sex": "5",
+          "colour": "6",
+          "sire": "Lonhro",
+          "dam": "Sassy Soda",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "6",
+          "horse_name": "Champagne Wishes",
+          "sex": "5",
+          "colour": "6",
+          "sire": "Eminent",
+          "dam": "Pink Bubbles",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "11",
+          "horse_name": "Pleasurenpain",
+          "sex": "5",
+          "colour": "7",
+          "sire": "Nadeem",
+          "dam": "Allstars",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "7",
+          "horse_name": "Here's Loosie",
+          "sex": "5",
+          "colour": "3",
+          "sire": "Turn Me Loose",
+          "dam": "Karmann Ghia",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "2",
+          "horse_name": "Unnamed",
+          "sex": "3",
+          "colour": "10",
+          "sire": "Vanbrugh",
+          "dam": "Golda",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "4",
+          "horse_name": "Unnamed",
+          "sex": "3",
+          "colour": "3",
+          "sire": "Turn Me Loose",
+          "dam": "Wakata",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "3",
+          "horse_name": "Unnamed",
+          "sex": "2",
+          "colour": "3",
+          "sire": "Eminent",
+          "dam": "Imaready",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "13",
+          "horse_name": "Zantabulous",
+          "sex": "5",
+          "colour": "15",
+          "sire": "Almanzor",
+          "dam": "Zantelagh",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "9",
+          "horse_name": "Truely Bound",
+          "sex": "3",
+          "colour": "3",
+          "sire": "Contributer",
+          "dam": "Cape Mapperley",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "10",
+          "horse_name": "Youmeandtuscany",
+          "sex": "3",
+          "colour": "3",
+          "sire": "Exceed and Excel",
+          "dam": "Ducale",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "1",
+          "horse_name": "Unnamed",
+          "sex": "3",
+          "colour": "3",
+          "sire": "Ardrossan",
+          "dam": "Uzayli",
+          "dam_sire": "",
+          "vendor": ""
+        },
+        {
+          "lot_no": "8",
+          "horse_name": "Sunfire",
+          "sex": "4",
+          "colour": "3",
+          "sire": "Darci Brahma",
+          "dam": "Flying Firebird",
+          "dam_sire": "",
+          "vendor": ""
+        }
+      ]
     }
   ],
   "diagnostics": {
