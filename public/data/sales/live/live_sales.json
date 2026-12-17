@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:17:12+00:00",
+  "generated_at": "2026-12-17T06:17:53+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-january-sale|2027-01",
@@ -34,6 +34,24 @@
       "house_url": "https://www.keeneland.com",
       "online": false,
       "first_seen": "2026-12-02",
+      "lots_error": "",
+      "lots": []
+    },
+    {
+      "id": "inglis|inglis-digital-aus|2027-01",
+      "house": "Inglis",
+      "country": "AUS",
+      "name": "Inglis Digital AUS",
+      "sale_type": "Mixed",
+      "start_date": "2027-01-16",
+      "end_date": null,
+      "is_active": false,
+      "is_new": true,
+      "status": "New",
+      "url": "https://inglisdigital.com/",
+      "house_url": "https://inglis.com.au",
+      "online": false,
+      "first_seen": "2026-12-17",
       "lots_error": "",
       "lots": []
     },
