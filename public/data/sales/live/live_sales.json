@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:18:13+00:00",
+  "generated_at": "2026-12-23T06:17:26+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-january-sale|2027-01",
@@ -93,6 +93,6 @@
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=21, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=26, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=0"
+    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=26, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=0"
   }
 }
