@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:17:45+00:00",
+  "generated_at": "2026-12-25T06:17:55+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-january-sale|2027-01",
@@ -45,9 +45,9 @@
       "sale_type": "Mixed",
       "start_date": "2026-12-27",
       "end_date": null,
-      "is_active": false,
+      "is_active": true,
       "is_new": false,
-      "status": "Upcoming",
+      "status": "Active",
       "url": "https://inglisdigital.com/",
       "house_url": "https://inglis.com.au",
       "online": false,
