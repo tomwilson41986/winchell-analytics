@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:16:08+00:00",
+  "generated_at": "2026-12-28T06:25:26+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-january-sale|2027-01",
@@ -16,24 +16,6 @@
       "house_url": "https://www.tattersallsonline.com",
       "online": true,
       "first_seen": "2026-12-15",
-      "lots_error": "",
-      "lots": []
-    },
-    {
-      "id": "obs|2027-winter-mixed-sale|2027-01",
-      "house": "OBS",
-      "country": "US",
-      "name": "2027 Winter Mixed Sale",
-      "sale_type": "Mixed",
-      "start_date": "2027-01-26",
-      "end_date": null,
-      "is_active": false,
-      "is_new": true,
-      "status": "New",
-      "url": "https://obssales.com/catalog/#/156",
-      "house_url": "https://obssales.com",
-      "online": false,
-      "first_seen": "2026-12-27",
       "lots_error": "",
       "lots": []
     },
@@ -56,20 +38,20 @@
       "lots": []
     },
     {
-      "id": "inglis|inglis-digital-aus|2026-12",
-      "house": "Inglis",
-      "country": "AUS",
-      "name": "Inglis Digital AUS",
+      "id": "obs|2027-winter-mixed-sale|2027-01",
+      "house": "OBS",
+      "country": "US",
+      "name": "2027 Winter Mixed Sale",
       "sale_type": "Mixed",
-      "start_date": "2026-12-27",
+      "start_date": "2027-01-26",
       "end_date": null,
-      "is_active": true,
+      "is_active": false,
       "is_new": false,
-      "status": "Active",
-      "url": "https://inglisdigital.com/",
-      "house_url": "https://inglis.com.au",
+      "status": "Upcoming",
+      "url": "https://obssales.com/catalog/#/156",
+      "house_url": "https://obssales.com",
       "online": false,
-      "first_seen": "2026-11-27",
+      "first_seen": "2026-12-27",
       "lots_error": "",
       "lots": []
     },
