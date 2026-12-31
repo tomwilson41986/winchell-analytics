@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:17:47+00:00",
+  "generated_at": "2026-12-31T06:17:58+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-january-sale|2027-01",
@@ -90,9 +90,27 @@
       "first_seen": "2026-12-17",
       "lots_error": "",
       "lots": []
+    },
+    {
+      "id": "gavelhouse|gavelhouse-com-thoroughbred-18-january-2027-auction|2027-01",
+      "house": "Gavelhouse",
+      "country": "NZ",
+      "name": "gavelhouse.com Thoroughbred 18 January 2027 auction",
+      "sale_type": "Mixed",
+      "start_date": "2027-01-18",
+      "end_date": null,
+      "is_active": false,
+      "is_new": true,
+      "status": "New",
+      "url": "https://gavelhouse.co.nz",
+      "house_url": "https://gavelhouse.co.nz",
+      "online": true,
+      "first_seen": "2026-12-31",
+      "lots_error": "",
+      "lots": []
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=0"
+    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
   }
 }
