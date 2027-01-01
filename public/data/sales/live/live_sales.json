@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:17:58+00:00",
+  "generated_at": "2027-01-01T06:18:58+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-january-sale|2027-01",
@@ -34,6 +34,24 @@
       "house_url": "https://www.keeneland.com",
       "online": false,
       "first_seen": "2026-12-02",
+      "lots_error": "",
+      "lots": []
+    },
+    {
+      "id": "fasig-tipton|january-digital-sale|2027-01",
+      "house": "Fasig-Tipton",
+      "country": "US",
+      "name": "January Digital Sale",
+      "sale_type": "Foal / Weanling",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-19",
+      "is_active": false,
+      "is_new": true,
+      "status": "New",
+      "url": "https://digital.fasigtipton.com/sales/",
+      "house_url": "https://www.fasigtipton.com",
+      "online": false,
+      "first_seen": "2027-01-01",
       "lots_error": "",
       "lots": []
     },
@@ -100,8 +118,8 @@
       "start_date": "2027-01-18",
       "end_date": null,
       "is_active": false,
-      "is_new": true,
-      "status": "New",
+      "is_new": false,
+      "status": "Live",
       "url": "https://gavelhouse.co.nz",
       "house_url": "https://gavelhouse.co.nz",
       "online": true,
@@ -111,6 +129,6 @@
     }
   ],
   "diagnostics": {
-    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=0, keeneland=5, fasigtipton=1, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
+    "source_status": "tattersalls=22, tattersalls_online=1, goffs=ERR:HTTPError, arqana=0, bbag=ERR:HTTPError, keeneland=5, fasigtipton=20, obs=1, inglis=25, magicmillions=1, nzb=ERR:HTTPError, gavelhouse=1"
   }
 }
