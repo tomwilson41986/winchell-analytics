@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:18:58+00:00",
+  "generated_at": "2027-01-02T06:15:40+00:00",
   "catalogues": [
     {
       "id": "tattersalls-online|online-january-sale|2027-01",
@@ -46,8 +46,8 @@
       "start_date": "2027-01-14",
       "end_date": "2027-01-19",
       "is_active": false,
-      "is_new": true,
-      "status": "New",
+      "is_new": false,
+      "status": "Upcoming",
       "url": "https://digital.fasigtipton.com/sales/",
       "house_url": "https://www.fasigtipton.com",
       "online": false,
